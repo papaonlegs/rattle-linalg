@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   reference-model:
-    runs-on: ubuntu-latest
+    runs-on: zipline
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v5
